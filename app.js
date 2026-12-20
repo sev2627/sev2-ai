@@ -87,10 +87,28 @@
     }
   }
 
+  function renderVisitCounter() {
+    const counter = document.getElementById("visitCount");
+    if (!counter) return;
+    fetch("https://countapi.mileshilliard.com/api/v1/hit/nadejda_vseki_den_sev2627")
+      .then(response => {
+        if (!response.ok) throw new Error("Counter request failed");
+        return response.json();
+      })
+      .then(result => {
+        const value = Number(result.value);
+        if (Number.isFinite(value)) counter.textContent = value.toLocaleString("bg-BG");
+      })
+      .catch(() => {
+        counter.textContent = "—";
+      });
+  }
+
   createSnow();
   renderDailyQuote();
   renderTopicGrid();
   renderTopicPage();
+  renderVisitCounter();
 
   setInterval(() => {
     const key = sofiaDateKey();

@@ -83,6 +83,8 @@ section { padding: 96px 0; }
 .footer-inner { display: flex; align-items: center; justify-content: space-between; gap: 18px; }
 .footer-brand { color: var(--ink); font-size: 17px; }
 .footer-inner p { margin: 0; }
+.visit-counter { color: var(--wood-dark); font-size: 13px; letter-spacing: .04em; }
+.visit-counter strong { color: var(--wood); font: 700 20px/1 var(--serif); }
 .back-link { color: var(--muted); font-size: 14px; }
 .topic-page-body { min-height: 100vh; }
 .topic-main { padding: 82px 0 104px; }
@@ -117,5 +119,6 @@ section { padding: 96px 0; }
   .topic-card h3 { font-size: 21px; }
   .footer-inner { display: block; text-align: center; }
   .footer-inner p { margin-top: 8px; }
+  .visit-counter { margin-top: 14px !important; }
   .topic-quote { padding: 45px 23px 34px; }
 }

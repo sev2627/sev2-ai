@@ -6,7 +6,7 @@
   <title>Цитати · Надежда всеки ден!</title>
   <meta name="description" content="Библейски цитати за твоя момент.">
   <meta name="theme-color" content="#fbf8f2">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; base-uri 'none'; object-src 'none'">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self' https://countapi.mileshilliard.com; base-uri 'none'; object-src 'none'">
   <link rel="stylesheet" href="style.css">
 </head>
 <body class="topic-page-body">
@@ -37,6 +37,7 @@
     <div class="wrap footer-inner">
       <div class="footer-brand">Надежда всеки ден!</div>
       <p>Вяра · Надежда · Любов</p>
+      <p class="visit-counter" aria-live="polite">Общо посещения: <strong id="visitCount">—</strong></p>
     </div>
   </footer>
 
