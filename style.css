@@ -84,7 +84,7 @@ section { padding: 96px 0; }
 .footer-brand { color: var(--ink); font-size: 17px; }
 .footer-inner p { margin: 0; }
 .visit-counter { color: var(--wood-dark); font-size: 13px; letter-spacing: .04em; }
-.visit-counter strong { color: var(--wood); font: 700 20px/1 var(--serif); }
+.visit-counter-badge { display: inline-block; height: 24px; width: auto; margin-left: 6px; vertical-align: middle; border-radius: 999px; }
 .back-link { color: var(--muted); font-size: 14px; }
 .topic-page-body { min-height: 100vh; }
 .topic-main { padding: 82px 0 104px; }
